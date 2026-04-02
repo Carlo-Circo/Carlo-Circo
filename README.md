@@ -59,11 +59,3 @@ I am Carlo Circo, a new developer with a thirst for constant learning and growth
 I am excited to continue my programming journey and collaborate on innovative projects. Reach out if you share similar interests or would like to connect over a coding challenge or game development idea. Let's code together and build amazing things!
 
 ### Stay tuned for more updates and projects coming your way! 🌟
-
---- 
-
-#### Add Some Fun Badges:
-
-![Generic badge](https://img.shields.io/badge/{LABEL}-{MESSAGE}-{COLOR})
-  
-Feel free to interact with me using the badge above!
