@@ -48,13 +48,10 @@ I am Carlo Circo, a new developer with a thirst for constant learning and growth
 ### Contact Me
 
 - 📫 Feel free to reach out to me via [email](mailto:carlo.circo@example.com)
-- 🌐 Connect with me on my [LinkedIn](https://www.linkedin.com/in/Carlo-Circo)
+- 🌐 Connect with me on my [LinkedIn](https://www.linkedin.com/in/carlo-circo-8aa503253/)
 
 ### GitHub Stats
 
-![Github Stats](https://github-readme-stats.vercel.app/api?username=Carlo-Circo)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Carlo-Circo)
-[![trophy](https://github-profile-trophy.vercel.app/?username=Carlo-Circo)](https://github.com/Carlo-Circo)
 [![GitHub Streak](https://streak-stats.demolab.com/?user=Carlo-Circo)](https://git.io/streak-stats)
 
 ### Let's Connect!
